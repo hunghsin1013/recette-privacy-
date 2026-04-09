@@ -1,5 +1,7 @@
 # recette-privacy-
 
+「中國版本（com.hunghsin.baking.china）不使用任何第三方帳號登入或雲端服務，所有資料僅儲存於使用者裝置本地。」
+
 ### 我們收集哪些資料                                                                                                                            
   - 本 App 使用 Firebase 匿名登入，不收集您的姓名、email 或任何個人識別資訊
   - 食譜、食材、庫存等資料儲存於您的裝置本地端（SQLite）                                                                                          
